@@ -20,8 +20,8 @@
   {{- /* 顺序：显式 weight 优先，其余按日期。两种数据不会混在同一专栏里。 */ -}}
   {{- $plain := where $pages "Params.weight" nil -}}
   {{- $weighted := where $pages "Params.weight" "!=" nil -}}
-  {{- $ordered := $plain.ByDate -}}
-  {{- range $weighted.ByWeight -}}{{- $ordered = $ordered | append . -}}{{- end -}}
+  {{- $ordered := sort $plain "Date" "asc" -}}
+  {{- range sort $weighted "Params.weight" "asc" -}}{{- $ordered = $ordered | append . -}}{{- end -}}
 
   {{- $count := len $pages -}}
   {{- $target := $c.targetCount | default $count -}}

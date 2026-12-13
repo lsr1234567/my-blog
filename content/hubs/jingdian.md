@@ -28,9 +28,12 @@ seriesList:
   - name: "阴符经"
     key: "阴符经"
     note: "总纲「观天之道」加解要上、中、下"
+  - name: "金刚经学记"
+    key: "金刚经学记"
+    note: "从三句义起手的共学讲记"
 match:
   categories: ["经典解读", "国学"]
-  series: ["鬼谷子的术", "阴符经"]
+  series: ["鬼谷子的术", "阴符经", "金刚经学记"]
   sections: []
 ---
 
